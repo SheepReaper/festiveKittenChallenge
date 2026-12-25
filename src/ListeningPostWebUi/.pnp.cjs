@@ -32,7 +32,7 @@ const RAW_RUNTIME_STATE =
           ["@ckeditor/ckeditor5-build-classic", "npm:40.2.0"],\
           ["@ckeditor/ckeditor5-vue", "npm:5.1.0"],\
           ["autoprefixer", "virtual:01d4b7e5a3c74926c62fa662c25f49913edd425511bb7078c56946506ce062bf785a3eb39cda70f04cbb5098b9df56208d734497a229424fec518115c69d8601#npm:10.7.0"],\
-          ["axios", "npm:1.21.1"],\
+          ["axios", "npm:1.23.0"],\
           ["babel-core", "npm:6.26.3"],\
           ["babel-helper-vue-jsx-merge-props", "npm:2.0.3"],\
           ["babel-loader", "virtual:01d4b7e5a3c74926c62fa662c25f49913edd425511bb7078c56946506ce062bf785a3eb39cda70f04cbb5098b9df56208d734497a229424fec518115c69d8601#npm:9.2.1"],\
@@ -2605,14 +2605,13 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["axios", [\
-      ["npm:1.21.1", {\
-        "packageLocation": "../../../../../../../../runner/cache/others/berry/cache/axios-npm-1.21.1-e35860632d-10c0.zip/node_modules/axios/",\
+      ["npm:1.23.0", {\
+        "packageLocation": "../../../../../../../../runner/cache/others/berry/cache/axios-npm-1.23.0-a5cf7acbc6-10c0.zip/node_modules/axios/",\
         "packageDependencies": [\
-          ["axios", "npm:1.21.1"],\
-          ["follow-redirects", "virtual:e35860632d9df39b54fd2b76eb992f6e6329033870a11ae6cc12a00a0dc532c1051df3dc48e175a57c3152930d2e44301de8d6d8a3c7e01ad0ea092280754cfd#npm:1.16.3"],\
+          ["axios", "npm:1.23.0"],\
+          ["follow-redirects", "virtual:a5cf7acbc624d948dcafb39657a5cbbf8f28bef77524c536264875595f7dbb2a23f4431ec4a770a9ae05830f6e9800a4da5693604b2dc57037c16a3a8c8f9801#npm:1.16.3"],\
           ["form-data", "npm:4.0.6"],\
-          ["https-proxy-agent", "npm:5.0.1"],\
-          ["proxy-from-env", "npm:2.1.0"]\
+          ["https-proxy-agent", "npm:5.0.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -6344,12 +6343,12 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:e35860632d9df39b54fd2b76eb992f6e6329033870a11ae6cc12a00a0dc532c1051df3dc48e175a57c3152930d2e44301de8d6d8a3c7e01ad0ea092280754cfd#npm:1.16.3", {\
-        "packageLocation": "./.yarn/__virtual__/follow-redirects-virtual-7186b89e3a/9/runner/cache/others/berry/cache/follow-redirects-npm-1.16.3-4551c9ce14-10c0.zip/node_modules/follow-redirects/",\
+      ["virtual:a5cf7acbc624d948dcafb39657a5cbbf8f28bef77524c536264875595f7dbb2a23f4431ec4a770a9ae05830f6e9800a4da5693604b2dc57037c16a3a8c8f9801#npm:1.16.3", {\
+        "packageLocation": "./.yarn/__virtual__/follow-redirects-virtual-2c893837e9/9/runner/cache/others/berry/cache/follow-redirects-npm-1.16.3-4551c9ce14-10c0.zip/node_modules/follow-redirects/",\
         "packageDependencies": [\
           ["@types/debug", null],\
           ["debug", null],\
-          ["follow-redirects", "virtual:e35860632d9df39b54fd2b76eb992f6e6329033870a11ae6cc12a00a0dc532c1051df3dc48e175a57c3152930d2e44301de8d6d8a3c7e01ad0ea092280754cfd#npm:1.16.3"]\
+          ["follow-redirects", "virtual:a5cf7acbc624d948dcafb39657a5cbbf8f28bef77524c536264875595f7dbb2a23f4431ec4a770a9ae05830f6e9800a4da5693604b2dc57037c16a3a8c8f9801#npm:1.16.3"]\
         ],\
         "packagePeers": [\
           "@types/debug",\
@@ -8140,7 +8139,7 @@ const RAW_RUNTIME_STATE =
           ["@ckeditor/ckeditor5-build-classic", "npm:40.2.0"],\
           ["@ckeditor/ckeditor5-vue", "npm:5.1.0"],\
           ["autoprefixer", "virtual:01d4b7e5a3c74926c62fa662c25f49913edd425511bb7078c56946506ce062bf785a3eb39cda70f04cbb5098b9df56208d734497a229424fec518115c69d8601#npm:10.7.0"],\
-          ["axios", "npm:1.21.1"],\
+          ["axios", "npm:1.23.0"],\
           ["babel-core", "npm:6.26.3"],\
           ["babel-helper-vue-jsx-merge-props", "npm:2.0.3"],\
           ["babel-loader", "virtual:01d4b7e5a3c74926c62fa662c25f49913edd425511bb7078c56946506ce062bf785a3eb39cda70f04cbb5098b9df56208d734497a229424fec518115c69d8601#npm:9.2.1"],\
@@ -10523,15 +10522,6 @@ const RAW_RUNTIME_STATE =
           ["forwarded", "npm:0.2.0"],\
           ["ipaddr.js", "npm:1.9.1"],\
           ["proxy-addr", "npm:2.0.7"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["proxy-from-env", [\
-      ["npm:2.1.0", {\
-        "packageLocation": "../../../../../../../../runner/cache/others/berry/cache/proxy-from-env-npm-2.1.0-ce678f045b-10c0.zip/node_modules/proxy-from-env/",\
-        "packageDependencies": [\
-          ["proxy-from-env", "npm:2.1.0"]\
         ],\
         "linkType": "HARD"\
       }]\
